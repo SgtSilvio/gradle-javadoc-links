@@ -13,7 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
-    readableName = "Gradle Javadoc Links Plugin"
+    readableName = "Javadoc Links Gradle Plugin"
     description = "Gradle plugin to ease defining Javadoc links"
     license {
         apache2()

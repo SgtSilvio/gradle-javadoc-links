@@ -1,4 +1,4 @@
-# Gradle Javadoc Links Plugin
+# Javadoc Links Gradle Plugin
 
 [![Gradle Plugin Portal](https://img.shields.io/gradle-plugin-portal/v/io.github.sgtsilvio.gradle.javadoc-links?color=brightgreen&style=for-the-badge)](https://plugins.gradle.org/plugin/io.github.sgtsilvio.gradle.javadoc-links)
 [![GitHub](https://img.shields.io/github/license/sgtsilvio/gradle-javadoc-links?color=brightgreen&style=for-the-badge)](LICENSE)
