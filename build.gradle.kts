@@ -13,6 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
+    moduleName = "$group.javadoc.links"
     readableName = "Javadoc Links Gradle Plugin"
     description = "Gradle plugin to ease defining Javadoc links"
     license {
@@ -31,6 +32,7 @@ metadata {
 
 kotlin {
     jvmToolchain(25)
+    compilerOptions.moduleName = metadata.moduleName
 }
 
 tasks.compileKotlin {
@@ -55,7 +57,7 @@ gradlePlugin {
     plugins {
         create("javadocLinks") {
             id = "$group.javadoc-links"
-            implementationClass = "$group.javadoc.links.JavadocLinksPlugin"
+            implementationClass = "${metadata.moduleName.get()}.JavadocLinksPlugin"
             tags = listOf("javadoc", "links")
             compatibility {
                 features {
